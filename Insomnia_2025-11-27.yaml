@@ -1,0 +1,481 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755784946859
+  modified: 1755784946859
+  description: ""
+collection:
+  - url: http://localhost:3000/novoaluno
+    name: novoAluno
+    meta:
+      id: req_c8b5268e876343aeb954846d2a074dba
+      created: 1764250057569
+      modified: 1764250646147
+      isPrivate: false
+      description: ""
+      sortKey: -1764250057570
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome":"Lucas P.",
+        	"turma":"Sala 03"
+        	
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/listaalunos
+    name: listaAlunos
+    meta:
+      id: req_fb38770972654db4b30b2efcb32fb290
+      created: 1764250895420
+      modified: 1764250986638
+      isPrivate: false
+      description: ""
+      sortKey: -1764250895420
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/atualizaaluno/3
+    name: atualizaAluno
+    meta:
+      id: req_17c6332ee0c142eab6b8e2cf1407d032
+      created: 1764251002033
+      modified: 1764251863319
+      isPrivate: false
+      description: ""
+      sortKey: -1764251002033
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome":"Victor Prado",
+        	"turma":"Sala 02"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/excluialuno/5
+    name: apagaAluno
+    meta:
+      id: req_0e244e4d632e4770ae665f976ee37099
+      created: 1764252113002
+      modified: 1764252154249
+      isPrivate: false
+      description: ""
+      sortKey: -1764252113002
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/novainscricao
+    name: novaInscricao
+    meta:
+      id: req_55265fc96852436c83836ec092809106
+      created: 1764252737592
+      modified: 1764252849660
+      isPrivate: false
+      description: ""
+      sortKey: -1764252737592
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        "data_servico":"2023-12-12",
+        "id_aluno":3,
+        	"id_oficina":3
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/listainscricoes
+    name: listaInscricao
+    meta:
+      id: req_1699e695ed0a4b4dbdfaef365e2d5994
+      created: 1764252887080
+      modified: 1764252939693
+      isPrivate: false
+      description: ""
+      sortKey: -1764252887080
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/atualizainscricao/2
+    name: atualizaInscricao
+    meta:
+      id: req_7a47c86f308e4626b5685251bbae8134
+      created: 1764253259851
+      modified: 1764256973761
+      isPrivate: false
+      description: ""
+      sortKey: -1764253259851
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"data_inscricao":"2023-12-11",
+        	"id_aluno":3,
+        	"id_oficina":4
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/
+    name: apagaInscricao
+    meta:
+      id: req_4727802d5ffb433bb0a696a23c28388c
+      created: 1764257172803
+      modified: 1764257527392
+      isPrivate: false
+      description: ""
+      sortKey: -1764257172803
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/novaoficina
+    name: novaOficina
+    meta:
+      id: req_46a90ea439434412be8b0eaca666a43e
+      created: 1764257971643
+      modified: 1764260752989
+      isPrivate: false
+      description: ""
+      sortKey: -1764258392078
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome":"Sala 05",
+        	"categoria":"Curso de música",
+        	"vagas":"30"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/listaoficinas
+    name: listaOficina
+    meta:
+      id: req_bbbb1b26b3284415bce3608e34b539ab
+      created: 1764258352760
+      modified: 1764259488088
+      isPrivate: false
+      description: ""
+      sortKey: -1764258352760
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/atualizaoficina/3
+    name: atualizaoficina
+    meta:
+      id: req_3016f2f5920b420a9c13c8f6f3de499f
+      created: 1764258431396
+      modified: 1764258782472
+      isPrivate: false
+      description: ""
+      sortKey: -1764258431396
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        "nome":"Sala 10",
+        	"categoria":"Curso de Robótica",
+        	"vagas":1
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/excluioficina/2
+    name: apagaOficina
+    meta:
+      id: req_160dd79ef04547dbb14929067d246f4e
+      created: 1764258873076
+      modified: 1764259495437
+      isPrivate: false
+      description: ""
+      sortKey: -1764258873076
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/inscricoesNomes/Sala 02
+    name: inscricoesOficina
+    meta:
+      id: req_8b38bf172a72409bb56ee7b7ae074c3d
+      created: 1764259534040
+      modified: 1764261586133
+      isPrivate: false
+      description: ""
+      sortKey: -1764259534040
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/inscricoesCategorias/Curso de Robótica
+    name: inscricoesCategoria
+    meta:
+      id: req_f75542a28c4b44929162d8534a6f72bf
+      created: 1764262228134
+      modified: 1764262642973
+      isPrivate: false
+      description: ""
+      sortKey: -1764262228134
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.1.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - name: bbtca
+    meta:
+      id: fld_a45fe2990d9f42d5a8d3d418ebb7b6f2
+      created: 1755785822643
+      modified: 1755785822643
+      sortKey: -1755785822643
+      description: ""
+    children:
+      - name: usuarios
+        meta:
+          id: fld_def86bc7b27343039eaa5218f1fe78f7
+          created: 1755785866452
+          modified: 1756390855287
+          sortKey: -1756390839086
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_33f7a1db78504266b98c283cbe9c71e3
+      created: 1756987977813
+      modified: 1756987977813
+      sortKey: -1756987977813
+      description: ""
+    children:
+      - name: Disciplinas
+        meta:
+          id: fld_23a0e49728914d46a3665654f1079eec
+          created: 1756987986530
+          modified: 1756987986530
+          sortKey: -1756987986530
+          description: ""
+        children:
+          - name: buscar
+            meta:
+              id: fld_3ba4fcae1082446a80e9aa9e07427d98
+              created: 1756992169269
+              modified: 1756992169269
+              sortKey: -1756992169269
+              description: ""
+  - name: hotel
+    meta:
+      id: fld_a25c87995827473f9cb0d5a585522c18
+      created: 1757607998273
+      modified: 1757607998273
+      sortKey: -1757607998273
+      description: ""
+  - name: av
+    meta:
+      id: fld_d284cac321324f9a8549ddcf5e08d0d8
+      created: 1758202595607
+      modified: 1758202595607
+      sortKey: -1758202595607
+      description: ""
+  - name: locadora1
+    meta:
+      id: fld_0a7d834b82d74eeb80c3ef3ef48069f0
+      created: 1758807619866
+      modified: 1759412298210
+      sortKey: -1758807619866
+      description: ""
+  - name: mundo_pet
+    meta:
+      id: fld_0b722b489b294ec9959ca4bc462c40ae
+      created: 1762777185805
+      modified: 1762777185804
+      sortKey: -1762777185805
+      description: ""
+  - name: oficinas_ext
+    meta:
+      id: fld_da137970f4674a419636b1229573f161
+      created: 1764250052565
+      modified: 1764250052565
+      sortKey: -1764250052565
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785022612
+    modified: 1755785022612
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785022456
+    modified: 1755785022456
+    isPrivate: false

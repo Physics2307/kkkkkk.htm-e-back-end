@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficinas Extracurriculares</title>
+    <link rel="stylesheet" href="style.inscricoes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>
+            <p>Oficinas Extracurriculares</p>
+        </h1>
+        <nav>
+            <ul>
+                <li><a href="#inscricoes">Inscrições</a></li>
+                <li><a href="#listaInscricao">Lista de Inscrições já registradas</a></li>
+                <li><a href="alunos.html">Página para os alunos</a></li>
+                <li><a href="index.html">Página inicial- Oficinas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="inscricoes">
+        <div class="container">
+            <h2>Inscrições</h2>
+            <div class="cards">
+                <div class="card">
+                    <label for="data">Data de Inscrição:</label>
+                    <input type="text" id="nome"><br>
+                    <label for="nomeA">Nome do Aluno:</label>
+                    <input type="text" id="nomeA"><br>
+                    <label for="nomeO">Nome da Oficina:</label>
+                    <input type="text" id="nomeO"><br>
+                </div>
+            </div>
+            <button id="cadastro"><b>Cadastrar Inscrição</b></button>
+    </section>
+    <section id="listaInscriao">
+        <div class="container">
+            <p>Confira algumas Inscrições já registradas!</p>
+            <div class="cards">
+                <div class="card">
+                    <table>
+                        <tr>
+                            <th>Id</th>
+                            <th>Data</th>
+                            <th>Nome do Aluno</th>
+                            <th>Nome da Oficina</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>2023-12-01</td>
+                            <td>José Gomes</td>
+                            <td>Sala 03</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>2023-12-03</td>
+                            <td>Victor Prado</td>
+                            <td>Sala 02</td>                    
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>2023-12-04</td>
+                            <td>Pedro Silva Camargo</td>
+                            <td>Sala 02</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+    </section>
+</body>
+
+</html>

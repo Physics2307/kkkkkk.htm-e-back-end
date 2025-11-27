@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    line-height: 1.6;
+}
+
+header {
+    background-image: linear-gradient(to right, rgb(64, 41, 127), rgb(97, 145, 234), rgb(24, 77, 210));
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: rgb(12, 12, 12);
+    cursor: pointer;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0, 0.1);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-bottom: 1rem;
+}
+
+.cards {
+    display: flex;
+    gap: 1rem;
+}
+
+.card {
+    background-image: linear-gradient(to right, rgb(23, 179, 241), rgb(55, 61, 243), rgb(62, 20, 189));
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+    box-shadow: 0 4px 8px white;
+    transition: transform 0.3s ease, box-shadow 0.3 ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px white;
+}
+input{
+    border-radius: 45px;
+    width:400px;
+    text-align: center;
+}
+
+
+button {
+    background-image: linear-gradient(to right, rgb(24, 7, 255), rgb(106, 85, 245), rgb(60, 20, 221));
+    border-radius: 50px;
+    width: 200px;
+    height: 50px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+
+table {
+    background-image: linear-gradient(to right, rgb(23, 179, 241), rgb(55, 61, 243), rgb(62, 20, 189));
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3 ease;
+    align-items: center;
+}
+
+td {
+    padding: 5px;
+    padding-left: 3px;
+    
+}
+
+td {
+    padding: 5px;
+    padding-left: 3px;
+    
+}
+
+table {
+  border-collapse: collapse; /* Remove espaços extras */
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left; /* Pode ser left, center ou right */
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px white inset !important;
+}
+
